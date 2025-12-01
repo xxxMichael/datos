@@ -1,0 +1,129 @@
+fecha,producto,categoria,cliente,ciudad,pais,cantidad,precio_unitario,descuento
+2024-01-05,Laptop Dell XPS,Computadoras,Juan Pérez,Madrid,España,2,1200.00,0.05
+2024-01-07,Mouse Logitech,Accesorios,María García,Barcelona,España,5,25.50,0.00
+2024-01-10,Monitor Samsung 27",Monitores,Carlos López,Valencia,España,1,450.00,0.10
+2024-01-12,Teclado Mecánico,Accesorios,Ana Martínez,Madrid,España,3,85.00,0.00
+2024-01-15,Laptop HP Pavilion,Computadoras,Pedro Sánchez,Sevilla,España,1,950.00,0.08
+2024-01-18,Webcam Logitech HD,Accesorios,Laura Fernández,Bilbao,España,2,75.00,0.05
+2024-01-20,SSD Samsung 1TB,Almacenamiento,Roberto Díaz,Madrid,España,4,120.00,0.00
+2024-01-22,Monitor LG 24",Monitores,Carmen Ruiz,Zaragoza,España,2,320.00,0.12
+2024-01-25,Laptop Lenovo ThinkPad,Computadoras,José Torres,Barcelona,España,1,1350.00,0.07
+2024-01-28,Auriculares Sony,Accesorios,Isabel Ramírez,Valencia,España,3,95.00,0.00
+2024-02-01,Impresora HP LaserJet,Impresoras,Miguel Ángel,Madrid,España,1,280.00,0.15
+2024-02-03,Tablet Samsung,Tablets,Patricia Moreno,Málaga,España,2,450.00,0.10
+2024-02-05,Mouse Inalámbrico,Accesorios,Francisco Jiménez,Murcia,España,8,18.50,0.00
+2024-02-08,Monitor ASUS 32",Monitores,Elena Castro,Madrid,España,1,620.00,0.08
+2024-02-10,Laptop ASUS ROG,Computadoras,David Ortiz,Barcelona,España,1,1850.00,0.05
+2024-02-12,Disco Duro Externo 2TB,Almacenamiento,Cristina Rubio,Palma,España,3,95.00,0.00
+2024-02-15,Teclado Logitech K380,Accesorios,Javier Serrano,Valencia,España,4,42.00,0.00
+2024-02-18,Webcam Microsoft,Accesorios,Lucía Blanco,Sevilla,España,2,89.00,0.10
+2024-02-20,Router TP-Link,Redes,Alberto Muñoz,Bilbao,España,2,65.00,0.00
+2024-02-22,SSD Kingston 500GB,Almacenamiento,Marta Gil,Madrid,España,5,75.00,0.05
+2024-02-25,Laptop MacBook Air,Computadoras,Raúl Hernández,Barcelona,España,1,1100.00,0.00
+2024-02-28,Impresora Epson,Impresoras,Silvia Navarro,Zaragoza,España,1,195.00,0.12
+2024-03-02,Monitor BenQ 27",Monitores,Antonio Prieto,Valencia,España,2,485.00,0.08
+2024-03-05,Tablet iPad,Tablets,Beatriz Sanz,Madrid,España,1,650.00,0.05
+2024-03-08,Ratón Gaming Razer,Accesorios,Sergio Pascual,Alicante,España,3,68.00,0.00
+2024-03-10,Switch Gigabit,Redes,Nuria Santos,Barcelona,España,1,45.00,0.00
+2024-03-12,Laptop Dell Inspiron,Computadoras,Óscar Iglesias,Madrid,España,2,875.00,0.10
+2024-03-15,Auriculares Bose,Accesorios,Pilar Lozano,Valladolid,España,1,245.00,0.00
+2024-03-18,Disco SSD NVMe 1TB,Almacenamiento,Manuel Guerrero,Sevilla,España,2,165.00,0.07
+2024-03-20,Webcam Razer Kiyo,Accesorios,Rosa Méndez,Bilbao,España,1,125.00,0.00
+2024-03-22,Monitor Dell UltraSharp,Monitores,Tomás Cruz,Barcelona,España,1,725.00,0.05
+2024-03-25,Laptop MSI Gaming,Computadoras,Inmaculada Vega,Madrid,España,1,1650.00,0.08
+2024-03-28,Teclado Corsair RGB,Accesorios,Fernando Molina,Valencia,España,2,135.00,0.00
+2024-03-30,Impresora Canon,Impresoras,Mercedes Delgado,Zaragoza,España,1,210.00,0.10
+2024-04-02,Tablet Huawei,Tablets,Ángel Ortega,Málaga,España,3,380.00,0.12
+2024-04-05,Router ASUS,Redes,Dolores Marín,Madrid,España,1,95.00,0.00
+2024-04-08,Laptop Acer Aspire,Computadoras,Andrés Giménez,Barcelona,España,2,725.00,0.08
+2024-04-10,Mouse Vertical,Accesorios,Concepción Fuentes,Sevilla,España,4,35.00,0.00
+2024-04-12,Monitor AOC 24",Monitores,Emilio Carrasco,Valencia,España,2,285.00,0.10
+2024-04-15,SSD Crucial 2TB,Almacenamiento,Teresa Domínguez,Bilbao,España,1,245.00,0.05
+2024-04-18,Auriculares HyperX,Accesorios,Vicente Vázquez,Madrid,España,3,78.00,0.00
+2024-04-20,Webcam Full HD,Accesorios,Amparo Reyes,Murcia,España,2,55.00,0.00
+2024-04-22,Laptop Surface Pro,Computadoras,Enrique Romero,Barcelona,España,1,1280.00,0.07
+2024-04-25,Teclado Mecánico RGB,Accesorios,Gloria Benítez,Madrid,España,2,115.00,0.00
+2024-04-28,Impresora Brother,Impresoras,Joaquín Suárez,Palma,España,1,175.00,0.15
+2024-04-30,Tablet Lenovo,Tablets,Josefa Cortés,Valencia,España,2,295.00,0.10
+2024-05-03,Monitor Samsung Curved,Monitores,Salvador Garrido,Madrid,España,1,575.00,0.08
+2024-05-05,Router Netgear,Redes,Guadalupe Santana,Barcelona,España,2,125.00,0.00
+2024-05-08,Laptop HP Envy,Computadoras,Ramón Calvo,Sevilla,España,1,1045.00,0.06
+2024-05-10,Disco Duro Portátil,Almacenamiento,Yolanda Hidalgo,Bilbao,España,4,68.00,0.00
+2024-05-12,Mouse Gaming Logitech,Accesorios,Ignacio Ibáñez,Madrid,España,5,52.00,0.05
+2024-05-15,Webcam Aukey,Accesorios,Encarnación León,Zaragoza,España,3,42.00,0.00
+2024-05-18,Monitor Philips 27",Monitores,Agustín Mora,Valencia,España,1,395.00,0.10
+2024-05-20,Laptop Xiaomi,Computadoras,Remedios Cabrera,Barcelona,España,1,895.00,0.08
+2024-05-22,Teclado Slim Apple,Accesorios,Marcos Román,Madrid,España,2,95.00,0.00
+2024-05-25,SSD WD Blue 1TB,Almacenamiento,Matilde Gutiérrez,Málaga,España,3,105.00,0.00
+2024-05-28,Auriculares JBL,Accesorios,Esteban Muñoz,Alicante,España,4,65.00,0.05
+2024-05-30,Impresora Xerox,Impresoras,Francisca Moya,Sevilla,España,1,265.00,0.12
+2024-06-02,Tablet Microsoft Surface,Tablets,Julián Parra,Madrid,España,1,825.00,0.07
+2024-06-05,Monitor LG UltraWide,Monitores,Manuela Ramos,Barcelona,España,1,895.00,0.05
+2024-06-08,Laptop Huawei MateBook,Computadoras,Lorenzo Flores,Valencia,España,2,965.00,0.10
+2024-06-10,Switch Managed,Redes,Visitación Benito,Bilbao,España,1,185.00,0.00
+2024-06-12,Mouse Ergonómico,Accesorios,Pablo Herrero,Madrid,España,6,28.00,0.00
+2024-06-15,Webcam 4K,Accesorios,Purificación Medina,Zaragoza,España,1,145.00,0.08
+2024-06-18,Laptop Gaming Alienware,Computadoras,Rubén Gallego,Barcelona,España,1,2350.00,0.05
+2024-06-20,Teclado Ergonómico,Accesorios,Milagros Jiménez,Sevilla,España,3,75.00,0.00
+2024-06-22,Disco SSD Externo,Almacenamiento,Nicolás Caballero,Madrid,España,2,135.00,0.07
+2024-06-25,Monitor ViewSonic,Monitores,Montserrat Carmona,Valencia,España,2,425.00,0.10
+2024-06-28,Auriculares Sennheiser,Accesorios,Pascual Márquez,Bilbao,España,1,185.00,0.00
+2024-06-30,Router Mesh,Redes,Nieves Méndez,Barcelona,España,1,215.00,0.05
+2024-07-02,Laptop Toshiba,Computadoras,Bartolomé Herrera,Madrid,España,2,785.00,0.10
+2024-07-05,Impresora Multifunción,Impresoras,Antonia Peña,Málaga,España,1,325.00,0.15
+2024-07-08,Tablet Amazon Fire,Tablets,Félix León,Murcia,España,3,125.00,0.12
+2024-07-10,SSD Samsung Pro,Almacenamiento,Rosario Santana,Barcelona,España,2,195.00,0.08
+2024-07-12,Mouse Bluetooth,Accesorios,Leandro Hidalgo,Madrid,España,7,22.00,0.00
+2024-07-15,Webcam Business,Accesorios,Asunción Mora,Valencia,España,2,95.00,0.05
+2024-07-18,Monitor Gaming ASUS,Monitores,Alejandro Cabrera,Sevilla,España,1,685.00,0.08
+2024-07-20,Laptop Chromebook,Computadoras,Sagrario Román,Bilbao,España,2,425.00,0.10
+2024-07-22,Teclado Inalámbrico,Accesorios,Gonzalo Gutiérrez,Barcelona,España,4,48.00,0.00
+2024-07-25,Router 5G,Redes,Milagros Moya,Madrid,España,1,175.00,0.00
+2024-07-28,Auriculares Gaming,Accesorios,Bernardo Parra,Zaragoza,España,3,88.00,0.07
+2024-07-30,Disco Duro NAS,Almacenamiento,Angustias Ramos,Valencia,España,1,385.00,0.05
+2024-08-02,Laptop Business HP,Computadoras,Celestino Flores,Madrid,España,2,1125.00,0.08
+2024-08-05,Monitor Portable,Monitores,Trinidad Benito,Barcelona,España,1,245.00,0.10
+2024-08-08,Tablet Samsung Tab S,Tablets,Urbano Herrero,Palma,España,1,525.00,0.07
+2024-08-10,Mouse Gaming Wireless,Accesorios,Virtudes Medina,Sevilla,España,4,58.00,0.00
+2024-08-12,Impresora Fotográfica,Impresoras,Modesto Gallego,Madrid,España,1,385.00,0.12
+2024-08-15,SSD Portátil 1TB,Almacenamiento,Clemente Jiménez,Valencia,España,3,125.00,0.05
+2024-08-18,Webcam Conference,Accesorios,Eugenio Caballero,Barcelona,España,1,175.00,0.00
+2024-08-20,Laptop Workstation,Computadoras,Perpetua Carmona,Bilbao,España,1,1875.00,0.06
+2024-08-22,Teclado Gaming,Accesorios,Hilario Márquez,Madrid,España,2,125.00,0.08
+2024-08-25,Monitor 4K,Monitores,Casimiro Méndez,Barcelona,España,1,625.00,0.10
+2024-08-28,Router WiFi 6,Redes,Genoveva Herrera,Valencia,España,1,145.00,0.00
+2024-08-30,Auriculares Bluetooth,Accesorios,Plácido Peña,Sevilla,España,5,45.00,0.05
+2024-09-02,Laptop Ultrabook,Computadoras,Eloísa León,Madrid,España,1,1295.00,0.07
+2024-09-05,Disco SSD M.2,Almacenamiento,Bernabé Santana,Barcelona,España,4,95.00,0.00
+2024-09-08,Mouse Trackball,Accesorios,Anunciación Hidalgo,Málaga,España,2,65.00,0.00
+2024-09-10,Impresora Láser Color,Impresoras,Epifanio Mora,Zaragoza,España,1,485.00,0.15
+2024-09-12,Tablet Android,Tablets,Araceli Cabrera,Valencia,España,2,285.00,0.10
+2024-09-15,Monitor Touchscreen,Monitores,Abundio Román,Madrid,España,1,725.00,0.08
+2024-09-18,Webcam Pro,Accesorios,Baldomero Gutiérrez,Barcelona,España,1,195.00,0.05
+2024-09-20,Laptop 2-in-1,Computadoras,Crescencia Moya,Sevilla,España,1,975.00,0.08
+2024-09-22,Teclado Compacto,Accesorios,Demetrio Parra,Bilbao,España,3,58.00,0.00
+2024-09-25,SSD Enterprise,Almacenamiento,Eduvigis Ramos,Madrid,España,1,425.00,0.00
+2024-09-28,Router Industrial,Redes,Fulgencio Flores,Valencia,España,1,295.00,0.05
+2024-09-30,Auriculares Studio,Accesorios,Generosa Benito,Barcelona,España,2,215.00,0.07
+2024-10-02,Laptop Convertible,Computadoras,Hermenegildo Herrero,Madrid,España,1,1185.00,0.08
+2024-10-05,Mouse Precision,Accesorios,Inocencia Medina,Málaga,España,4,42.00,0.00
+2024-10-08,Monitor Professional,Monitores,Justiniano Gallego,Barcelona,España,1,1125.00,0.10
+2024-10-10,Webcam Studio,Accesorios,Liboria Jiménez,Valencia,España,1,285.00,0.05
+2024-10-12,Tablet Pro,Tablets,Melitón Caballero,Sevilla,España,1,895.00,0.07
+2024-10-15,Disco Duro Raid,Almacenamiento,Nemesia Carmona,Madrid,España,1,625.00,0.00
+2024-10-18,Laptop Premium,Computadoras,Ovidio Márquez,Barcelona,España,1,2150.00,0.06
+2024-10-20,Teclado Premium,Accesorios,Primitiva Méndez,Bilbao,España,2,165.00,0.08
+2024-10-22,Impresora Enterprise,Impresoras,Quintín Herrera,Zaragoza,España,1,725.00,0.15
+2024-10-25,Router Enterprise,Redes,Rufina Peña,Valencia,España,1,385.00,0.00
+2024-10-28,Monitor Curved 34",Monitores,Saturnino León,Madrid,España,1,895.00,0.10
+2024-10-30,SSD NVMe Pro,Almacenamiento,Teófila Santana,Barcelona,España,2,245.00,0.08
+2024-11-02,Laptop Gaming Pro,Computadoras,Ulises Hidalgo,Sevilla,España,1,2475.00,0.05
+2024-11-05,Auriculares Premium,Accesorios,Valentina Mora,Madrid,España,2,275.00,0.07
+2024-11-08,Mouse Professional,Accesorios,Wenceslao Cabrera,Valencia,España,3,68.00,0.00
+2024-11-10,Webcam Enterprise,Accesorios,Xenia Román,Barcelona,España,1,325.00,0.05
+2024-11-12,Tablet Enterprise,Tablets,Zacarías Gutiérrez,Bilbao,España,1,1125.00,0.08
+2024-11-15,Monitor UltraWide 49",Monitores,Adoración Moya,Madrid,España,1,1475.00,0.10
+2024-11-18,Laptop Creator,Computadoras,Bonifacio Parra,Barcelona,España,1,1825.00,0.07
+2024-11-20,Teclado Profesional,Accesorios,Crescencio Ramos,Valencia,España,2,145.00,0.00
+2024-11-22,Disco SSD Enterprise,Almacenamiento,Digna Flores,Sevilla,España,2,385.00,0.08
+2024-11-25,Router Profesional,Redes,Escolástica Benito,Madrid,España,1,265.00,0.00
